@@ -9,3 +9,10 @@ const  students = ["Anik", "Badhon", "Chayan", "Dihan", "Emon" , "Asif"];
 
 console.log(students.sort());
 
+const  roll = [1, 2, 3, 4, 5, 6];
+
+const maxRoll= (roll)=>{
+    return  roll.sort((a,b)=> a-b);
+
+}
+console.log(maxRoll(roll));
